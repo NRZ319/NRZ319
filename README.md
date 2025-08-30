@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Mamad</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nrz319&label=Profile%20views&color=0e75b6&style=flat" alt="nrz319" /> </p>
 
+<img align="right" alt="nrz319" width="350" src="https://cdn.hashnode.com/res/hashnode/image/upload/v1693696671265/00285840-d18f-42be-8cf3-c88f3320e3e0.gif">
+
 - 🌱 I’m currently learning **Angular**
 
 - 💬 Ask me about **css and html**
